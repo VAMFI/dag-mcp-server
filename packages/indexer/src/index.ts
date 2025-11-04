@@ -16,3 +16,6 @@ export type { EmbedderConfig } from './services/embedder.service.js';
 
 export { ChunkerService } from './services/chunker.service.js';
 export type { DocChunk, ParsedCodeChunk, CodeChunkParams } from './services/chunker.service.js';
+
+export { IndexingOrchestrator } from './services/orchestrator.service.js';
+export type { OrchestratorConfig, IndexingResult } from './services/orchestrator.service.js';
