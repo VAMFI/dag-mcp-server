@@ -1,0 +1,38 @@
+{
+  "name": "@vamfi/dag-root",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Documentation Augmented Generation (DAG) - Multi-ecosystem MCP server for version-aware code documentation",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces",
+    "test": "npm run test --workspaces",
+    "lint": "eslint packages --ext .ts",
+    "clean": "rm -rf packages/*/dist packages/*/node_modules node_modules"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "documentation",
+    "embeddings",
+    "semantic-search",
+    "npm",
+    "library-docs"
+  ],
+  "author": "VAMFI Inc.",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@typescript-eslint/eslint-plugin": "^8.19.1",
+    "@typescript-eslint/parser": "^8.19.1",
+    "eslint": "^9.17.0",
+    "prettier": "^3.4.2",
+    "typescript": "^5.7.3"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  }
+}
