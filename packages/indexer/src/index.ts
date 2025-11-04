@@ -10,3 +10,6 @@ export type { NPMPackageMetadata, SourceFile } from './services/npm-crawler.serv
 
 export { ASTParserService } from './services/ast-parser.service.js';
 export type { FunctionInfo, ClassInfo, MethodInfo, ExportInfo } from './services/ast-parser.service.js';
+
+export { EmbedderService } from './services/embedder.service.js';
+export type { EmbedderConfig } from './services/embedder.service.js';
