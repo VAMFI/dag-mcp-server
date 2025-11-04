@@ -13,3 +13,6 @@ export type { FunctionInfo, ClassInfo, MethodInfo, ExportInfo } from './services
 
 export { EmbedderService } from './services/embedder.service.js';
 export type { EmbedderConfig } from './services/embedder.service.js';
+
+export { ChunkerService } from './services/chunker.service.js';
+export type { DocChunk, ParsedCodeChunk, CodeChunkParams } from './services/chunker.service.js';
