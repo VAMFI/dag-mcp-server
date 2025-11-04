@@ -1,0 +1,31 @@
+{
+  "name": "@vamfi/dag-shared",
+  "version": "0.1.0",
+  "description": "Shared types and interfaces for DAG MCP server",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc --build",
+    "test": "tsx --test --experimental-test-coverage __tests__/*.test.ts",
+    "clean": "rm -rf dist *.tsbuildinfo"
+  },
+  "keywords": [
+    "types",
+    "interfaces",
+    "dag"
+  ],
+  "author": "VAMFI Inc.",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "tsx": "^4.20.6",
+    "typescript": "^5.7.3"
+  }
+}
