@@ -7,3 +7,6 @@ export type { QdrantConfig, SearchFilters, SearchResult } from './services/qdran
 
 export { NPMCrawlerService } from './services/npm-crawler.service.js';
 export type { NPMPackageMetadata, SourceFile } from './services/npm-crawler.service.js';
+
+export { ASTParserService } from './services/ast-parser.service.js';
+export type { FunctionInfo, ClassInfo, MethodInfo, ExportInfo } from './services/ast-parser.service.js';
