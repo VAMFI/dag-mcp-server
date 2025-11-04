@@ -1,0 +1,27 @@
+{
+  "name": "@vamfi/dag-mcp-server",
+  "version": "0.1.0",
+  "description": "MCP server for library documentation indexing and retrieval",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "dag-mcp-server": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc --build",
+    "test": "tsx --test --experimental-test-coverage __tests__/**/*.test.ts",
+    "dev": "tsx watch src/index.ts",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "@vamfi/dag-indexer": "^0.1.0",
+    "@vamfi/dag-shared": "^0.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
